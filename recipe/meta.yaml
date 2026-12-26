@@ -3,7 +3,7 @@
 
 package:
   name: r-jmv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 65a19876c5a39e5809aa71011fb298d1b893d01181843ca5b863ab2130ff8226
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
